@@ -1,0 +1,8 @@
+.env
+__pycache__/
+*.pyc
+venv/
+data/
+leads_*.csv
+leads_*.json
+leads_*.xlsx
